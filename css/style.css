@@ -1,0 +1,708 @@
+/* Reset */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    overflow-x: hidden;
+    font-family: 'Poppins', sans-serif;
+}
+
+h1 {
+    display: none;
+}
+
+a {
+    text-decoration: none;
+    color: #000;
+}
+
+input[type='submit'] {
+    background-color: #CE0E2D;
+    color: #ffffff;
+    border: 0;
+    outline: 0;
+    cursor: pointer;
+    font-weight: 700;
+}
+
+/* Main navigation */
+
+header {
+    width: 100vw;
+    height: 10vh;
+    background-color: #24272A;
+    padding: 1vh 5vh;
+}
+
+.logo {
+    float: left;    
+}
+
+.logo img {
+    height: 7vh;
+}
+
+nav {
+    float: right;
+    height: 8vh;
+}
+
+.navigation {
+    width: 45vw;
+    height: 8vh;
+    display: flex;
+    flex-flow: row wrap;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.navigation a {
+    font-weight: 600;
+    color: #ffffff;
+}
+
+.navigation a:hover {
+    color: #CE0E2D;
+}
+
+.dropdown {
+    display: inline-block;
+}
+
+.dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: #24272A;
+    width: 20vw;
+    box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+    z-index: 1;
+    padding-top: 4vh;
+}
+
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+
+.dropdown-content ul {
+    display: flex;
+    flex-flow: column nowrap;
+    row-gap: 1vh;
+}
+
+.dropdown-content ul li a{
+    display: block;
+    width: inherit;
+    height: inherit;
+    padding: 2vh 5vh;
+}
+
+.dropdown-content ul li a:hover {
+    background-color: #CE0E2D;
+    color: #ffffff;
+}
+
+.membersLogin {
+    display: inline-block;
+    background-color: #CE0E2D;
+    padding: 0.5vh 2vh;
+    border-radius: 12px;
+}
+
+.membersLogin:hover {
+    background-color: #ffffff;
+    color: #CE0E2D;
+}
+
+/* Footer */
+
+footer {
+    width: 100vw;
+    height: 30vh;
+
+    background-color: #24272A;
+    color: #ffffff;
+
+    display: flex;
+    justify-content: space-around;
+    align-content: center;
+
+    padding: 5vh;
+}
+
+footer a {
+    color: #ffffff;
+}
+
+footer a:hover {
+    color: #CE0E2D;
+}
+
+.logoFooter {
+    margin-bottom: 2vw;
+}
+
+.logoFooter img {
+    height: 10vh;
+}
+
+.socialMedia p {
+    float: left;
+    margin-right: 2vh;
+}
+
+.sitemap {
+    display: flex;
+    column-gap: 5vh;
+}
+
+.sitemap ul li{
+    margin-bottom: 1vh;
+}
+
+.copyright {
+    width: 100vw;
+    text-align: center;
+    color: #ffffff;
+    background-color: #24272A;
+    padding-bottom: 2vh;
+}
+
+/* Home Page */
+
+.hero {
+    width: 100vw;
+    height: 70vh;
+    background-image: url('../images/hero-image.jpeg');
+    background-repeat: no-repeat;
+    background-size: cover;
+
+    display: flex;
+    flex-flow: column nowrap;
+    justify-content: center;
+    row-gap: 2vh;
+
+    padding: 0 10vh;
+}
+
+h2 {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+    font-size: 2.5em;
+    color: #fff;
+}
+
+.primaryBtn {
+    display: inline-block;
+    width: 9vw;
+    padding: 1vh 2vh;
+    background-color: #CE0E2D;
+    border-radius: 12px;
+    text-align: center;
+    color: #ffffff;
+    font-weight: 600;
+}
+
+.primaryBtn:hover {
+    background-color: #fff;
+    color: #CE0E2D;
+}
+
+.benefits {
+    width: 100vw;
+    height: 30vh;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    align-items: center;
+}
+
+.benefitContent {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.benefitContent h3{
+    margin-top: 2vh;
+}
+
+.smaller {
+    font-size: 0.9em;
+}
+
+.benefitContent img {
+    max-width: 64px;
+    max-height: 64px;
+}
+
+.equipmentGrid {
+    width: 100vw;
+    height: 80vh;
+    display: grid;
+    grid-template-areas: 'weight strength strength'
+    'weight conditioning conditioning'
+    'weight cardio cardio';
+}
+
+.equipmentGrid a {
+    display: block;
+    background-repeat: no-repeat;
+    background-size: cover;
+    padding: 2vh 3vh;
+}
+
+.equipmentGrid h2 {
+    color: #CE0E2D;
+    font-family: "Roboto Condensed", sans-serif;
+}
+
+.black {
+    color: #000;
+    font-family: "Roboto Condensed", sans-serif;
+}
+
+.white {
+    color: #ffffff;
+    font-family: "Roboto Condensed", sans-serif;
+}
+
+.weight {
+    grid-area: weight;
+    background-image: url('../images/weights.jpg');
+    text-shadow: 2px 2px 2px black;
+
+}
+
+.strength {
+    grid-area: strength;
+    background-image: url('../images/strength.jpg');
+    text-shadow: 2px 2px 2px black;
+
+}
+
+.conditioning {
+    grid-area: conditioning;
+    background-image: url('../images/conditioning.jpg');
+    text-shadow: 2px 2px 2px black;
+
+}
+
+.cardio {
+    grid-area: cardio;
+    background-image: url('../images/cardio.jpg');
+    text-shadow: 2px 2px 2px black;
+}
+
+.schedule {
+    width: 100vw;
+    height: 40vh;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    row-gap: 3vh;
+}
+
+.scheduleContent img{
+    float: left;
+    max-width: 100px;
+    max-height: 100px;
+}
+
+.scheduleContent h2 {
+    color: #CE0E2D;
+    font-family: 'Roboto Condensed', sans-serif;
+}
+
+.schedule p {
+    color: #000;
+}
+
+.schedule a {
+    display: block;
+    background-color: #CE0E2D;
+    color: #ffffff;
+    padding: 1vh 2vh;
+    border-radius: 12px;
+}
+
+.schedule a:hover {
+    background-color: #24272A;
+}
+
+/* Equipment Pages */
+
+.equipImage {
+    width: 30vw;
+    height: 100vh;
+    float: left;
+    overflow-y: hidden;
+}
+
+.equipImage img {
+    height: 100vh;
+}
+
+.equipContent {
+    width: 70vw;
+    height: 100vh;
+    padding: 2vh 5vh;
+}
+
+.equipContent h2, .pagesContent h2 {
+    color: #CE0E2D;
+    font-family: 'Roboto Condensed', sans-serif;
+    border-bottom: 1px solid #24272A;
+    text-transform: uppercase;
+}
+
+.equipBody p {
+    margin-top: 3vh;
+}
+
+/* Pages */
+
+/* About Us */
+.pagesContent {
+    width: 100vw;
+    min-height: 60vh;
+    padding: 3vh 5vh;
+
+}
+
+.pagesContent h2 {
+    margin-bottom: 3vh;
+}
+
+.mission {
+    width: 45vw;
+    float: left;
+    margin-top: 2vh;
+}
+
+.values {
+    width: 45vw;
+    float: right;
+    margin-top: 2vh;
+}
+
+.pagesContent h3 {
+    font-weight: 400;
+    color: #CE0E2D;
+}
+
+.pagesContent ul li {
+    list-style: square;
+    display: list-item;
+    margin-left: 1em;
+}
+
+.pagesContent table {
+    width: 40vw;
+    border: 1px solid #8b8b8b;
+    border-collapse: collapse; 
+    margin-top: 3vh;
+}
+
+.pagesContent thead {
+    background-color: #CE0E2D;
+    color: #fff;
+}
+
+.pagesContent tr {
+    border: 1px solid #8b8b8b;
+}
+
+.pagesContent td {
+    padding: 1vh;
+    text-align: center;
+}
+
+/* Contact us */
+.form {
+    width: 40vw;
+    float: left;
+    background-color: #24272A;
+    border-radius: 24px;
+}
+
+.pagesContent form {
+    display: flex;
+    flex-direction: column;
+    width: 35vw;
+    margin: 0 auto;
+
+    padding: 3vh 2vh;
+}
+
+label {
+    color: #ffffff;
+}
+
+.pagesContent input {
+    height: 4vh;
+    padding: 1vh;
+    margin-bottom: 2vh;
+    border-radius: 12px;
+}
+
+.pagesContent textarea {
+    padding: 1vh;
+    margin-bottom: 2vh;
+    border-radius: 12px;
+}
+
+.pagesContent input[type="submit"] {
+    height: 5vh;
+}
+
+.contactContent {
+    width: 50vw;
+    float: left;
+    margin-left: 5vh;
+}
+
+.methods {
+    display: flex;
+    column-gap: 2vh;
+    margin-top: 2vh;
+}
+
+.methods img {
+    height: 36px;
+    width: 36px;
+}
+
+.contactContent iframe {
+    width: 100%;
+    height: 35vh;
+    margin-top: 5vh;
+}
+
+/* Login */
+.login {
+    width: 100vw;
+    height: 90vh;
+    background-image: url('../images/login-bg.jpeg');
+    background-repeat: no-repeat;
+    background-size: cover;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    row-gap: 5vh;
+}
+
+.login h2 {
+    font-family: 'Roboto Condensed', sans-serif;
+    text-transform: uppercase;
+    font-size: 3.5em;
+}
+
+.loginContent form {
+    width: 35vw;
+    background-color: #ffffff;
+    padding: 5vh;
+    border-radius: 24px;
+
+    display: flex;
+    flex-direction: column;
+}
+
+.loginContent input {
+    height: 6vh;
+    padding: 2vh;
+    border-radius: 6px;
+    border: 1px solid #8b8b8b;
+    margin-bottom: 2vh;
+}
+
+
+.loginContent p {
+    font-size: 0.75em;
+}
+
+.errors {
+    color: #CE0E2D;
+}
+
+/* Auth Section */
+
+.submenu {
+    width: 100vw;
+    height: 6vh;
+    padding: 1vh 5vh;
+    background-color: #CE0E2D;
+
+    display: flex;
+    justify-content: space-between;
+}
+
+.submenu ul {
+    display: flex;
+    column-gap: 5vh;
+    align-items: center;
+    font-weight: 700;
+}
+
+.submenu a {
+    color: #ffffff;
+}
+
+.submenu button {
+    background-color: transparent;
+    border: 0;
+    outline: 0;
+    cursor: pointer;
+    color: #ffffff;
+    font-weight: 700;
+    font-size: 1em;
+}
+
+.dashboardContent {
+    width: 100vw;
+    min-height: 50vh;
+    padding: 5vh;
+}
+
+.dashboardTitle {
+    color: #000000;
+    font-size: 1.75em;
+    font-weight: 600;
+    float: left;
+}
+
+.green {
+    color: green;
+}
+
+.red {
+    color: #CE0E2D;
+}
+
+.dashboardTable {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 3vh; 
+}
+
+.dashboardTable th {
+    text-align: left;
+}
+
+
+.dashboardTable tr {
+    border-bottom: 1px solid #8b8b8b;
+}
+
+.dashboardTable td {
+    padding: 1vh 0;
+}
+
+.dashboardTable.actions {
+    text-align: right !important;
+}
+
+.action {
+    display: flex;
+    justify-content: flex-end;
+    margin-right: 5vh;
+}
+
+.createButton {
+    float: right;
+    display: block;
+
+    background-color: #005CB9;
+    color: #ffffff;
+    font-weight: 600;
+    padding: 1vh 5vh;
+    border-radius: 12px;
+}
+
+
+.actionIcons {
+    width: 24px;
+    height: 24px;
+    margin-right: 1vh;
+}
+
+.tables {
+    margin-top: 3vh;
+}
+
+.personalInfo form {
+    display: flex;
+    justify-content: space-evenly;
+    column-gap: 5vh;
+}
+
+.personalInfo form div {
+    display: flex;
+    flex-direction: column;
+    width: 90%;
+}
+
+
+.personalInfo form input, .personalInfo form select, .routineCru form input, .routineCru form select {
+    padding: 1vh 2vh;
+    border-radius: 6px;
+    border: 1px solid #8b8b8b;
+    margin-bottom: 2vh;
+}
+
+.routineCru form label, .userForm label,.personalInfo form label {
+    color: #000;
+}
+
+.routineCru form div {
+    margin-top: 2vh;
+}
+
+
+.routineName {
+    display: flex;
+    flex-direction: column;
+}
+
+.routineName input {
+    width: 20vw;
+}
+
+.userForm {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    column-gap: 4vh;
+    row-gap: 2vh;
+}
+
+.field {
+    display: flex;
+    flex-direction: column;
+    row-gap: 0.5vh;
+}
+
+.userForm input[type='submit'] {
+    border-radius: 12px;
+}
+
+.classForm label {
+    display: none;
+}
+
+.assign input{
+    width: 15vw;
+    height: 5vh;
+    padding: 1vh;
+    border: 1px solid #8b8b8b;
+    border-radius: 12px;
+}
+
+.assign button {
+    cursor: pointer;
+}
